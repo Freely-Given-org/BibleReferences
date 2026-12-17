@@ -1,5 +1,7 @@
 # BibleReferences
 
+[![Licence](https://img.shields.io/github/license/Freely-Given-org/BibleReferences?label=licence)](https://github.com/Freely-Given-org/BibleReferences/blob/main/LICENSE)
+
 Open string definitions for links referencing Bible text
 
 There's zero attempt to force this upon anybody, but simply to have something available for those who are looking and interested in working collaboratively.
